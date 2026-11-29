@@ -1,4 +1,4 @@
-# ARGOS — European AI Championship, Paris round
+# ARGOS - European AI Championship, Paris round
 
 **21–22 November 2026, organized by CISPA, SprintML and PoC Innovation.**
 
